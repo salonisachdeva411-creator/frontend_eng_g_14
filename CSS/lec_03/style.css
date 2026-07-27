@@ -1,0 +1,60 @@
+body{
+    background-color:rgb(203, 233, 239);
+    padding-top:50px;
+    margin-bottom:20px;
+    img {
+        display: block;       
+        margin: 0 auto;
+        margin-top:-60px; 
+        padding:30px;  
+        border-radius:50px;   
+}
+}
+.container{
+    color:rgb(23, 1, 1);
+    text-align:center;
+    padding:5px;
+    margin: 10px;
+    margin-top:auto;
+    border:dotted rgb(28, 28, 2);
+    border-radius: 50px;
+    float:left;
+    font-size:15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container1{
+    color:rgb(23, 1, 1);
+    text-align:center;
+    padding:5px;
+    margin: 10px;
+    margin-top:auto;
+    border:double rgb(28, 28, 2);
+    border-radius: 50px;
+    float:right;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container2{
+    color:rgb(23, 1, 1);
+    text-align:center;
+    padding:5px;
+    margin: 10px;
+    margin-top:auto;
+    border:dotted rgb(28, 28, 2);
+    border-radius: 50px;
+    float:left;
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+}
+.container3{
+    color:rgb(23, 1, 1);
+    text-align:center;
+    padding:5px;
+    margin: 10px;
+    margin-top:auto;
+    border:double rgb(28, 28, 2);
+    border-radius: 50px;
+    float:right;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
